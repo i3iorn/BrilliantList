@@ -102,9 +102,8 @@ It should be repeated on a real phone before the release goes out.
 ### 1.1 The repository gets a licence (done)
 
 The repository is public now, and without a licence nobody may use the code -
-the README even links to a `LICENSE` that did not exist. It has the Apache
-License 2.0, the text from apache.org. MIT is one command away if that suits
-the project better.
+the README even links to a `LICENSE` that did not exist. The licence is now
+MIT + No Capture License (MITNC-1.1), with the full text in `LICENSE`.
 
 ### 1.2 The About section (done)
 

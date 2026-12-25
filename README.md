@@ -1,5 +1,7 @@
 # BrilliantList
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 *A gentle, private space to collect and revisit the small, brilliant things in life.*
 
 ## Download
@@ -75,4 +77,4 @@ Contributions are welcome! There are no formal guidelines yet—if you have idea
 BrilliantList is built with strong privacy and security practices in mind. For more details, see [SECURITY.md](SECURITY.md). No security guarantees are made.
 
 ## License
-[Apache License 2.0](LICENSE) — you may use, change and redistribute it, under the conditions of the licence.
+MIT + No Capture License (MITNC-1.1) — see [LICENSE](LICENSE). You may use, change and redistribute it, under the conditions of the licence.
